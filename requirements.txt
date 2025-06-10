@@ -7,7 +7,7 @@ pillow==10.3.0
 PyAutoGUI==0.9.54
 pydub==0.25.1
 python-socketio==5.11.2
-requests==2.31.0
+requests==2.32.4
 websocket-client==1.7.0
 websockets==12.0
 pycaw==20240210
